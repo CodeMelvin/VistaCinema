@@ -218,8 +218,6 @@ VistaCinema/
 
 ## 🔒 Security Notes
 
-This is a **demo/portfolio build** — some things are simplified on purpose and should not be copied into a real production service:
-
 - Passwords are hashed with **SHA-256 + a random salt** (`PasswordUtil`) before being stored — no plain-text passwords.
 - Database credentials live in `config/db.properties`, which is **git-ignored** and never committed; the template `db.properties.example` is committed instead.
 - All SQL uses `PreparedStatement` (no SQL injection), and the admin dashboard never displays stored passwords.
