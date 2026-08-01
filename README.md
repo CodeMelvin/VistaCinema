@@ -2,8 +2,6 @@
 
 A desktop cinema ticketing application built with **Java Swing (NetBeans GUI Builder)** and **MySQL**. Customers can browse the movie catalog, watch trailers, pick seats, and book tickets in real time; admins manage the catalog, review every booking, and export printable monthly reports.
 
-Built as the final project (UAS) for the **PBO — Pemrograman Berorientasi Objek (Object-Oriented Programming)** course.
-
 ---
 
 ## ✨ Features
@@ -220,7 +218,7 @@ VistaCinema/
 
 ## 🔒 Security Notes
 
-This is an **educational project** — some things are simplified on purpose and should not be copied into a real production service:
+This is a **demo/portfolio build** — some things are simplified on purpose and should not be copied into a real production service:
 
 - Passwords are hashed with **SHA-256 + a random salt** (`PasswordUtil`) before being stored — no plain-text passwords.
 - Database credentials live in `config/db.properties`, which is **git-ignored** and never committed; the template `db.properties.example` is committed instead.
