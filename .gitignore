@@ -1,0 +1,20 @@
+# ----- NetBeans -----
+nbproject/private/
+build/
+dist/
+nbactions.xml
+nb-configuration.xml
+
+# ----- Libraries (downloaded manually, see README) -----
+lib/
+
+# ----- Credentials -----
+Email dan Password.txt
+config/db.properties
+
+# ----- OS -----
+Thumbs.db
+Desktop.ini
+
+# ----- Logs -----
+*.log

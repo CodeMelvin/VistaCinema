@@ -1,0 +1,8 @@
+# VistaCinema database configuration
+# Copy this file to config/db.properties and fill in your MySQL settings.
+# config/db.properties is NOT committed to the repository.
+db.host=localhost
+db.port=3306
+db.name=vistacinema
+db.username=root
+db.password=
